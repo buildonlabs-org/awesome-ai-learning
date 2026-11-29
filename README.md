@@ -86,6 +86,8 @@ Learning with AI is a superpower. These tools use artificial intelligence to per
 - [Photomath](https://photomath.com/) - Scan math problems and get AI-powered step-by-step explanations.
 - [Symbolab](https://www.symbolab.com/) - AI math solver with detailed solution steps.
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Replay recorded AI explanations of mathematics and science with drawn diagrams; new lesson generation requires model API keys.
 ## AI for Language Learning
 
 - [Duolingo](https://www.duolingo.com/) - AI-powered language learning with spaced repetition.
