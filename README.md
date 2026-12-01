@@ -33,6 +33,7 @@ Learning with AI is a superpower. These tools use artificial intelligence to per
 - [Brilliant](https://brilliant.org/) - Interactive STEM learning with AI-driven problem sequences that adapt to your level.
 - [DataCamp](https://www.datacamp.com/) - AI-powered courses for data science, Python, R, and SQL with hands-on exercises.
 - [Codecademy](https://www.codecademy.com/) - Interactive coding courses with AI features for personalized learning paths.
+- [Studio Cortex](https://studio-cortex.com/) - AI course generator that writes a course plan, lessons with quizzes, flashcards and an AI tutor; the plan and first lesson are free.
 
 ## AI Coding Assistants
 
