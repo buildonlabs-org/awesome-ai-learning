@@ -34,6 +34,8 @@ Learning with AI is a superpower. These tools use artificial intelligence to per
 - [DataCamp](https://www.datacamp.com/) - AI-powered courses for data science, Python, R, and SQL with hands-on exercises.
 - [Codecademy](https://www.codecademy.com/) - Interactive coding courses with AI features for personalized learning paths.
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Study-path app and tutor skill with source-grounded quizzes and permission-gated actions; source and mock benchmark are free, own-material generation needs API keys.
 ## AI Coding Assistants
 
 - [GitHub Copilot](https://github.com/features/copilot) - AI pair programmer that suggests code as you type. Great for learning patterns.
